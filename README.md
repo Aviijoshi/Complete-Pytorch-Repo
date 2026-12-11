@@ -1,2 +1,2 @@
 # Complete-Pytorch-Repo
-Hey everyone so this repo will be of pytorch where i will be learning everything about pytorch and will be sharing my learnings here.
+A comprehensive hands-on journey into PyTorch, starting from the fundamentals and progressing towards advanced deep learning concepts. This repository covers tensors, tensor operations, tensor manipulation, automatic differentiation (Autograd), computational graphs, neural networks, loss functions, optimizers, model training, and evaluation. It includes practical code implementations, experiments, and examples to understand how PyTorch works and how it is used to build, train, and deploy deep learning models for real-world AI applications.
